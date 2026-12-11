@@ -31071,6 +31071,16 @@
       "nonCounted": false
     },
     {
+      "id": 430,
+      "name": "Abigail Williams (Santa)",
+      "class": "Pretender",
+      "rarity": "SR",
+      "attribute": "earth",
+      "cardType": "",
+      "atlasId": 2800800,
+      "nonCounted": false
+    },
+    {
       "id": 432,
       "name": "Richard I",
       "class": "Saber",
@@ -31148,6 +31158,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-11T00:40:46.412Z"
+    "cloudSnapshotAt": "2026-12-11T15:48:28.283Z"
   }
 }
