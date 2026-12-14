@@ -8805,6 +8805,48 @@
           ],
           "servantCoins": null
         },
+        "429": {
+          "level": 90,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 1,
+          "skills": [
+            2,
+            2,
+            1
+          ],
+          "appendSkills": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "servantCoins": null
+        },
+        "430": {
+          "level": 80,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 2,
+          "skills": [
+            4,
+            4,
+            4
+          ],
+          "appendSkills": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "servantCoins": null
+        },
         "432": {
           "level": 100,
           "bond": 5,
@@ -31158,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-14T01:53:44.090Z"
+    "cloudSnapshotAt": "2026-12-14T16:36:21.800Z"
   }
 }
