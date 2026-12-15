@@ -75,7 +75,7 @@
           "grail": 0,
           "fouHp": 0,
           "fouAtk": 0,
-          "np": 43,
+          "np": 44,
           "skills": [
             8,
             8,
@@ -1839,7 +1839,7 @@
           "grail": 0,
           "fouHp": 0,
           "fouAtk": 0,
-          "np": 9,
+          "np": 10,
           "skills": [
             9,
             8,
@@ -3834,7 +3834,7 @@
           "grail": 0,
           "fouHp": 0,
           "fouAtk": 0,
-          "np": 7,
+          "np": 8,
           "skills": [
             9,
             9,
@@ -8662,8 +8662,8 @@
           "level": 120,
           "bond": 9,
           "grail": 15,
-          "fouHp": 600,
-          "fouAtk": 620,
+          "fouHp": 840,
+          "fouAtk": 860,
           "np": 4,
           "skills": [
             10,
@@ -8748,7 +8748,7 @@
           "grail": 0,
           "fouHp": 0,
           "fouAtk": 0,
-          "np": 34,
+          "np": 35,
           "skills": [
             9,
             9,
@@ -8813,9 +8813,9 @@
           "fouAtk": 0,
           "np": 1,
           "skills": [
-            2,
-            2,
-            1
+            7,
+            6,
+            6
           ],
           "appendSkills": [
             null,
@@ -31200,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-14T16:36:21.800Z"
+    "cloudSnapshotAt": "2026-12-15T12:59:33.229Z"
   }
 }
