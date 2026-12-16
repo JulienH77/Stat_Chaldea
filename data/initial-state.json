@@ -5432,16 +5432,16 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
+            10,
             9,
-            9,
-            9
+            10
           ],
           "appendSkills": [
             null,
+            6,
             null,
-            null,
-            null,
-            null
+            6,
+            6
           ],
           "servantCoins": 25
         },
@@ -8813,13 +8813,13 @@
           "fouAtk": 0,
           "np": 1,
           "skills": [
-            9,
-            9,
-            9
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
-            null,
+            4,
             null,
             null,
             null
@@ -31200,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-16T06:25:22.189Z"
+    "cloudSnapshotAt": "2026-12-16T17:27:28.764Z"
   }
 }
