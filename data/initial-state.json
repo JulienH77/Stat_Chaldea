@@ -5810,9 +5810,9 @@
           "fouAtk": 0,
           "np": 4,
           "skills": [
-            4,
-            4,
-            4
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -6139,16 +6139,16 @@
           "servantCoins": null
         },
         "298": {
-          "level": null,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": null,
+          "level": 80,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 1,
           "skills": [
-            null,
-            null,
-            null
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             null,
@@ -6671,9 +6671,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            8,
-            8,
-            8
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             6,
@@ -8519,9 +8519,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            8,
-            8,
-            8
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             4,
@@ -8828,15 +8828,15 @@
         },
         "430": {
           "level": 80,
-          "bond": 0,
+          "bond": 3,
           "grail": 0,
           "fouHp": 0,
           "fouAtk": 0,
           "np": 2,
           "skills": [
-            8,
-            8,
-            8
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -31200,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-16T17:27:28.764Z"
+    "cloudSnapshotAt": "2026-12-16T23:29:46.635Z"
   }
 }
