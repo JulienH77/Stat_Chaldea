@@ -308,9 +308,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            4,
             7,
-            4
+            7,
+            7
           ],
           "appendSkills": [
             4,
@@ -687,7 +687,7 @@
           "np": 5,
           "skills": [
             7,
-            4,
+            6,
             9
           ],
           "appendSkills": [
@@ -708,8 +708,8 @@
           "np": 5,
           "skills": [
             9,
-            6,
-            6
+            7,
+            7
           ],
           "appendSkills": [
             4,
@@ -728,9 +728,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            4,
-            4,
-            4
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             4,
@@ -833,9 +833,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            4,
-            4,
-            4
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             4,
@@ -938,9 +938,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            4,
-            4,
-            4
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             4,
@@ -1127,9 +1127,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            4,
-            4,
-            4
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             4,
@@ -1190,9 +1190,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            5,
-            4,
-            4
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             4,
@@ -3521,9 +3521,9 @@
           "fouAtk": 0,
           "np": 2,
           "skills": [
-            4,
-            4,
-            4
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             null,
@@ -3962,9 +3962,9 @@
           "fouAtk": 0,
           "np": 9,
           "skills": [
-            8,
-            8,
-            8
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             4,
@@ -4172,9 +4172,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            4,
-            4,
-            4
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             4,
@@ -4193,9 +4193,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            6,
-            6,
-            6
+            7,
+            7,
+            7
           ],
           "appendSkills": [
             null,
@@ -4760,9 +4760,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            4,
-            4,
-            4
+            8,
+            8,
+            8
           ],
           "appendSkills": [
             null,
@@ -5222,9 +5222,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            6,
-            6,
-            6
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             4,
@@ -5285,9 +5285,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            4,
-            4,
-            4
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             4,
@@ -5306,9 +5306,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            6,
-            6,
-            6
+            7,
+            7,
+            7
           ],
           "appendSkills": [
             4,
@@ -5348,9 +5348,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            4,
-            4,
-            4
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             4,
@@ -5621,9 +5621,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            8,
+            9,
             7,
-            8
+            9
           ],
           "appendSkills": [
             4,
@@ -7028,9 +7028,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            5,
-            5,
-            5
+            8,
+            8,
+            8
           ],
           "appendSkills": [
             4,
@@ -8771,9 +8771,9 @@
           "fouAtk": 0,
           "np": 1,
           "skills": [
-            9,
-            9,
-            9
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
@@ -8792,9 +8792,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            8,
-            8,
-            8
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -31200,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-18T10:27:42.569Z"
+    "cloudSnapshotAt": "2026-12-18T16:26:41.218Z"
   }
 }
