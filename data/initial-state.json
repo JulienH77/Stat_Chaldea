@@ -119,9 +119,9 @@
           "fouAtk": 0,
           "np": 6,
           "skills": [
-            8,
-            8,
-            8
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -854,8 +854,8 @@
           "fouAtk": 0,
           "np": 4,
           "skills": [
-            7,
-            7,
+            8,
+            8,
             8
           ],
           "appendSkills": [
@@ -1442,9 +1442,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            7,
-            7,
-            7
+            8,
+            8,
+            8
           ],
           "appendSkills": [
             4,
@@ -2408,9 +2408,9 @@
           "fouAtk": 0,
           "np": 10,
           "skills": [
-            7,
-            7,
-            7
+            8,
+            8,
+            8
           ],
           "appendSkills": [
             4,
@@ -2765,9 +2765,9 @@
           "fouAtk": 0,
           "np": 5,
           "skills": [
-            7,
-            7,
-            7
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             4,
@@ -3794,9 +3794,9 @@
           "fouAtk": 0,
           "np": 11,
           "skills": [
-            7,
-            7,
-            7
+            8,
+            8,
+            8
           ],
           "appendSkills": [
             4,
@@ -5894,9 +5894,9 @@
           "fouAtk": 0,
           "np": 1,
           "skills": [
-            7,
-            7,
-            7
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -7805,9 +7805,9 @@
           "fouAtk": 0,
           "np": 4,
           "skills": [
-            7,
-            7,
-            7
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -31200,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-21T08:43:34.058Z"
+    "cloudSnapshotAt": "2026-12-21T18:14:23.033Z"
   }
 }
