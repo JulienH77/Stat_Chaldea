@@ -2,14 +2,14 @@
   "version": 2,
   "source": "Rayshift public API",
   "region": "NA",
-  "updatedAt": "2026-12-23T13:38:12.335Z",
+  "updatedAt": "2026-12-23T22:51:47.821Z",
   "players": {
     "julien": {
       "code": "939739133",
       "name": "oShaRKio",
-      "lastUpdate": 1790951667,
-      "lastLogin": 1790920698,
-      "guid": "eac03a2e-6db4-46fb-a924-e33ded3f4905",
+      "lastUpdate": 1798038497,
+      "lastLogin": 1798038326,
+      "guid": "6ed4dcd5-fa64-46c4-8bbb-246fe6fd3f29",
       "decksPresent": [
         1,
         2,
@@ -19,16 +19,16 @@
         32
       ],
       "decks": {
-        "0": "https://rayshift.io/static/images/deck-gen/na/939739133/eac03a2e-6db4-46fb-a924-e33ded3f4905/1/1.png",
-        "1": "https://rayshift.io/static/images/deck-gen/na/939739133/eac03a2e-6db4-46fb-a924-e33ded3f4905/8/1.png"
+        "0": "https://rayshift.io/static/images/deck-gen/na/939739133/6ed4dcd5-fa64-46c4-8bbb-246fe6fd3f29/1/1.png",
+        "1": "https://rayshift.io/static/images/deck-gen/na/939739133/6ed4dcd5-fa64-46c4-8bbb-246fe6fd3f29/8/1.png"
       },
       "deckImages": {
-        "1": "https://rayshift.io/static/images/deck-gen/na/939739133/eac03a2e-6db4-46fb-a924-e33ded3f4905/1/9.png",
-        "2": "https://rayshift.io/static/images/deck-gen/na/939739133/eac03a2e-6db4-46fb-a924-e33ded3f4905/2/9.png",
-        "4": "https://rayshift.io/static/images/deck-gen/na/939739133/eac03a2e-6db4-46fb-a924-e33ded3f4905/4/9.png",
-        "8": "https://rayshift.io/static/images/deck-gen/na/939739133/eac03a2e-6db4-46fb-a924-e33ded3f4905/8/9.png",
-        "16": "https://rayshift.io/static/images/deck-gen/na/939739133/eac03a2e-6db4-46fb-a924-e33ded3f4905/16/9.png",
-        "32": "https://rayshift.io/static/images/deck-gen/na/939739133/eac03a2e-6db4-46fb-a924-e33ded3f4905/32/9.png"
+        "1": "https://rayshift.io/static/images/deck-gen/na/939739133/6ed4dcd5-fa64-46c4-8bbb-246fe6fd3f29/1/9.png",
+        "2": "https://rayshift.io/static/images/deck-gen/na/939739133/6ed4dcd5-fa64-46c4-8bbb-246fe6fd3f29/2/9.png",
+        "4": "https://rayshift.io/static/images/deck-gen/na/939739133/6ed4dcd5-fa64-46c4-8bbb-246fe6fd3f29/4/9.png",
+        "8": "https://rayshift.io/static/images/deck-gen/na/939739133/6ed4dcd5-fa64-46c4-8bbb-246fe6fd3f29/8/9.png",
+        "16": "https://rayshift.io/static/images/deck-gen/na/939739133/6ed4dcd5-fa64-46c4-8bbb-246fe6fd3f29/16/9.png",
+        "32": "https://rayshift.io/static/images/deck-gen/na/939739133/6ed4dcd5-fa64-46c4-8bbb-246fe6fd3f29/32/9.png"
       },
       "message": "ok"
     },
