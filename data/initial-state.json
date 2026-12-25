@@ -8980,15 +8980,15 @@
         },
         "4": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            5,
-            5,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -9022,14 +9022,14 @@
         },
         "6": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": 1,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 2,
           "skills": [
-            6,
-            4,
+            9,
+            9,
             9
           ],
           "appendSkills": [
@@ -9106,15 +9106,15 @@
         },
         "10": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": 1,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 5,
           "skills": [
-            5,
-            5,
-            7
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -9190,14 +9190,14 @@
         },
         "14": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 2,
           "skills": [
-            9,
-            1,
+            10,
+            10,
             10
           ],
           "appendSkills": [
@@ -9274,15 +9274,15 @@
         },
         "18": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 2,
           "skills": [
             1,
-            0,
-            0
+            1,
+            1
           ],
           "appendSkills": [
             null,
@@ -9505,15 +9505,15 @@
         },
         "29": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            9,
-            9,
-            1
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
@@ -9526,15 +9526,15 @@
         },
         "30": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 3,
           "skills": [
-            7,
-            7,
-            8
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
@@ -10114,15 +10114,15 @@
         },
         "58": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 7,
           "skills": [
-            5,
-            1,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -10429,15 +10429,15 @@
         },
         "73": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            1,
-            1,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -10450,15 +10450,15 @@
         },
         "74": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 2,
           "skills": [
-            1,
-            0,
-            0
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             null,
@@ -10534,14 +10534,14 @@
         },
         "78": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
             9,
-            7,
+            9,
             9
           ],
           "appendSkills": [
@@ -10618,15 +10618,15 @@
         },
         "82": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
             1,
-            0,
-            0
+            1,
+            1
           ],
           "appendSkills": [
             null,
@@ -10702,15 +10702,15 @@
         },
         "87": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 2,
           "skills": [
-            1,
-            0,
-            0
+            4,
+            4,
+            4
           ],
           "appendSkills": [
             null,
@@ -10849,15 +10849,15 @@
         },
         "94": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            1,
-            1,
-            1
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             null,
@@ -10975,15 +10975,15 @@
         },
         "100": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            1,
-            0,
-            0
+            6,
+            6,
+            6
           ],
           "appendSkills": [
             null,
@@ -10996,15 +10996,15 @@
         },
         "101": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": 1,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 4,
           "skills": [
-            7,
-            7,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -11164,15 +11164,15 @@
         },
         "109": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
             1,
-            0,
-            0
+            1,
+            1
           ],
           "appendSkills": [
             null,
@@ -11206,15 +11206,15 @@
         },
         "111": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            5,
-            5,
-            5
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
@@ -11437,15 +11437,15 @@
         },
         "122": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            1,
-            1,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -11668,15 +11668,15 @@
         },
         "133": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
             4,
             5,
-            8
+            9
           ],
           "appendSkills": [
             null,
@@ -11752,15 +11752,15 @@
         },
         "137": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            1,
-            9,
-            6
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
@@ -11815,15 +11815,15 @@
         },
         "140": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 2,
           "skills": [
             9,
             9,
-            2
+            9
           ],
           "appendSkills": [
             null,
@@ -11836,15 +11836,15 @@
         },
         "141": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            5,
-            3,
-            7
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -11941,15 +11941,15 @@
         },
         "146": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 4,
           "skills": [
             10,
             10,
-            1
+            10
           ],
           "appendSkills": [
             null,
@@ -11962,15 +11962,15 @@
         },
         "147": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            5,
-            5,
-            5
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -12151,15 +12151,15 @@
         },
         "159": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
             1,
-            0,
-            0
+            1,
+            1
           ],
           "appendSkills": [
             null,
@@ -12277,15 +12277,15 @@
         },
         "165": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 2,
           "skills": [
-            1,
-            1,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -12508,15 +12508,15 @@
         },
         "177": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            1,
-            1,
-            1
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
@@ -12613,14 +12613,14 @@
         },
         "182": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
             9,
-            3,
+            9,
             9
           ],
           "appendSkills": [
@@ -12655,15 +12655,15 @@
         },
         "184": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 2,
           "skills": [
-            6,
-            6,
-            6
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -12676,15 +12676,15 @@
         },
         "185": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
             1,
-            0,
-            0
+            1,
+            1
           ],
           "appendSkills": [
             null,
@@ -12823,15 +12823,15 @@
         },
         "192": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": 2,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 5,
           "skills": [
-            8,
-            7,
-            5
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -12844,10 +12844,10 @@
         },
         "193": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 3,
           "skills": [
             1,
@@ -12865,14 +12865,14 @@
         },
         "194": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            5,
-            5,
+            9,
+            9,
             9
           ],
           "appendSkills": [
@@ -13222,13 +13222,13 @@
         },
         "211": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            6,
+            10,
             10,
             10
           ],
@@ -13390,15 +13390,15 @@
         },
         "219": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            5,
-            6,
-            5
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -13579,15 +13579,15 @@
         },
         "228": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 4,
           "skills": [
             9,
-            7,
-            6
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -13684,15 +13684,15 @@
         },
         "233": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            5,
-            5,
-            5
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
@@ -13747,15 +13747,15 @@
         },
         "236": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            1,
-            0,
-            0
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
@@ -13852,15 +13852,15 @@
         },
         "242": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            5,
-            5,
-            5
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -13873,15 +13873,15 @@
         },
         "243": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            5,
-            5,
-            5
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -14062,15 +14062,15 @@
         },
         "252": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            4,
-            4,
-            4
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -14271,16 +14271,16 @@
           "servantCoins": null
         },
         "262": {
-          "level": null,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": null,
+          "level": 1,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 3,
           "skills": [
-            null,
-            null,
-            null
+            5,
+            5,
+            5
           ],
           "appendSkills": [
             null,
@@ -14293,14 +14293,14 @@
         },
         "263": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
             10,
-            8,
+            10,
             10
           ],
           "appendSkills": [
@@ -14314,15 +14314,15 @@
         },
         "264": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            6,
-            6,
-            6
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -14461,13 +14461,13 @@
         },
         "271": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            5,
+            10,
             10,
             10
           ],
@@ -14713,10 +14713,10 @@
         },
         "283": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
             1,
@@ -14818,15 +14818,15 @@
         },
         "288": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            5,
-            5,
-            5
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -15091,15 +15091,15 @@
         },
         "301": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            8,
-            6,
-            8
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -15280,15 +15280,15 @@
         },
         "310": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 2,
           "skills": [
-            1,
-            1,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -15469,15 +15469,15 @@
         },
         "319": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            1,
-            1,
-            1
+            4,
+            4,
+            4
           ],
           "appendSkills": [
             null,
@@ -15490,14 +15490,14 @@
         },
         "320": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
             1,
-            1,
+            2,
             1
           ],
           "appendSkills": [
@@ -15595,11 +15595,11 @@
         },
         "325": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": 3,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 4,
           "skills": [
             10,
             10,
@@ -15700,15 +15700,15 @@
         },
         "330": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            9,
-            9,
-            1
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
@@ -15742,15 +15742,15 @@
         },
         "332": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            1,
-            1,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -15973,15 +15973,15 @@
         },
         "344": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 2,
           "skills": [
-            6,
-            6,
-            6
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -16036,15 +16036,15 @@
         },
         "347": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            1,
-            1,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -16183,15 +16183,15 @@
         },
         "354": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 2,
           "skills": [
-            6,
-            6,
-            6
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -16267,15 +16267,15 @@
         },
         "358": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 3,
           "skills": [
-            1,
-            1,
-            1
+            4,
+            4,
+            4
           ],
           "appendSkills": [
             null,
@@ -16707,16 +16707,16 @@
           "servantCoins": null
         },
         "379": {
-          "level": null,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": null,
+          "level": 80,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 5,
           "skills": [
-            null,
-            null,
-            null
+            4,
+            4,
+            4
           ],
           "appendSkills": [
             null,
@@ -16876,15 +16876,15 @@
         },
         "387": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            1,
-            1,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -16897,15 +16897,15 @@
         },
         "388": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": 1,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 3,
           "skills": [
+            10,
             1,
-            1,
-            1
+            10
           ],
           "appendSkills": [
             null,
@@ -17170,15 +17170,15 @@
         },
         "401": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            1,
-            1,
-            1
+            4,
+            4,
+            4
           ],
           "appendSkills": [
             null,
@@ -17233,15 +17233,15 @@
         },
         "404": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 1,
           "skills": [
-            1,
-            1,
-            1
+            4,
+            4,
+            4
           ],
           "appendSkills": [
             null,
@@ -17254,15 +17254,15 @@
         },
         "405": {
           "level": 80,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
-            1,
-            1,
-            1
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -17300,7 +17300,7 @@
           "grail": 0,
           "fouHp": 0,
           "fouAtk": 0,
-          "np": 3,
+          "np": 4,
           "skills": [
             10,
             10,
@@ -17589,16 +17589,16 @@
           "servantCoins": null
         },
         "423": {
-          "level": null,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": null,
+          "level": 80,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 2,
           "skills": [
-            null,
-            null,
-            null
+            9,
+            9,
+            9
           ],
           "appendSkills": [
             null,
@@ -17610,16 +17610,16 @@
           "servantCoins": null
         },
         "424": {
-          "level": null,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": null,
+          "level": 80,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 5,
           "skills": [
-            null,
-            null,
-            null
+            10,
+            10,
+            10
           ],
           "appendSkills": [
             null,
@@ -31200,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-25T17:26:40.942Z"
+    "cloudSnapshotAt": "2026-12-25T22:02:49.137Z"
   }
 }
