@@ -13242,11 +13242,11 @@
           "servantCoins": null
         },
         "212": {
-          "level": 90,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "level": 120,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
             10,
@@ -13494,11 +13494,11 @@
           "servantCoins": null
         },
         "224": {
-          "level": 90,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "level": 120,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
             10,
@@ -13956,11 +13956,11 @@
           "servantCoins": null
         },
         "247": {
-          "level": 90,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "level": 120,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
             10,
@@ -14481,12 +14481,12 @@
           "servantCoins": null
         },
         "272": {
-          "level": 90,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
-          "np": 3,
+          "level": 120,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
+          "np": 5,
           "skills": [
             10,
             10,
@@ -16665,11 +16665,11 @@
           "servantCoins": null
         },
         "377": {
-          "level": 90,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "level": 120,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
             10,
@@ -16854,11 +16854,11 @@
           "servantCoins": null
         },
         "386": {
-          "level": 90,
-          "bond": null,
-          "grail": null,
-          "fouHp": null,
-          "fouAtk": null,
+          "level": 120,
+          "bond": 0,
+          "grail": 0,
+          "fouHp": 0,
+          "fouAtk": 0,
           "np": 5,
           "skills": [
             10,
@@ -31200,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-25T22:02:49.137Z"
+    "cloudSnapshotAt": "2026-12-26T02:12:44.618Z"
   }
 }
