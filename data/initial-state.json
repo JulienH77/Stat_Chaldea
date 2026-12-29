@@ -1724,7 +1724,7 @@
             null,
             null,
             null,
-            null
+            4
           ],
           "servantCoins": 45
         },
@@ -3089,7 +3089,7 @@
             null,
             null,
             null,
-            null
+            4
           ],
           "servantCoins": null
         },
@@ -5437,7 +5437,7 @@
             10
           ],
           "appendSkills": [
-            null,
+            6,
             6,
             null,
             6,
@@ -5668,7 +5668,7 @@
             10
           ],
           "appendSkills": [
-            3,
+            10,
             null,
             null,
             10,
@@ -6092,7 +6092,7 @@
             null,
             null,
             null,
-            null
+            7
           ],
           "servantCoins": null
         },
@@ -6470,7 +6470,7 @@
             null,
             null,
             null,
-            null
+            4
           ],
           "servantCoins": null
         },
@@ -6764,7 +6764,7 @@
             null,
             null,
             null,
-            null
+            6
           ],
           "servantCoins": null
         },
@@ -7274,7 +7274,7 @@
         },
         "353": {
           "level": 90,
-          "bond": 10,
+          "bond": 11,
           "grail": 0,
           "fouHp": 0,
           "fouAtk": 0,
@@ -7288,7 +7288,7 @@
             null,
             6,
             null,
-            null,
+            5,
             null
           ],
           "servantCoins": null
@@ -7958,7 +7958,7 @@
           ],
           "appendSkills": [
             null,
-            6,
+            8,
             null,
             null,
             null
@@ -8167,10 +8167,10 @@
             4
           ],
           "appendSkills": [
-            null,
+            1,
             4,
             null,
-            null,
+            1,
             1
           ],
           "servantCoins": null
@@ -8822,7 +8822,7 @@
             6,
             null,
             null,
-            null
+            6
           ],
           "servantCoins": null
         },
@@ -31200,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-29T12:39:36.499Z"
+    "cloudSnapshotAt": "2026-12-29T20:28:21.658Z"
   }
 }
