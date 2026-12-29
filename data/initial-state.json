@@ -8664,7 +8664,7 @@
           "grail": 15,
           "fouHp": 840,
           "fouAtk": 860,
-          "np": 4,
+          "np": 6,
           "skills": [
             10,
             10,
@@ -8672,9 +8672,9 @@
           ],
           "appendSkills": [
             null,
+            8,
             null,
-            null,
-            null,
+            8,
             10
           ],
           "servantCoins": null
@@ -31200,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2026-12-29T04:15:04.605Z"
+    "cloudSnapshotAt": "2026-12-29T12:39:36.499Z"
   }
 }
