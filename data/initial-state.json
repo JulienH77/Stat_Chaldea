@@ -1839,7 +1839,7 @@
           "grail": 0,
           "fouHp": 0,
           "fouAtk": 0,
-          "np": 10,
+          "np": 11,
           "skills": [
             9,
             8,
@@ -3750,7 +3750,7 @@
           "grail": 0,
           "fouHp": 0,
           "fouAtk": 0,
-          "np": 8,
+          "np": 9,
           "skills": [
             10,
             10,
@@ -31200,6 +31200,6 @@
   "meta": {
     "friendProfiles": "basic-skills-np-level-defaulted-to-rarity-cap",
     "friendProfileResetVersion": 2,
-    "cloudSnapshotAt": "2027-01-01T03:20:23.620Z"
+    "cloudSnapshotAt": "2027-01-01T11:28:51.897Z"
   }
 }
